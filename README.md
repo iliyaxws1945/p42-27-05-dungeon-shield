@@ -165,7 +165,7 @@ y = 9   ##########
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
 | 1. Ловушка | `GameMap.cs`, `Levels.cs`, `Actions.cs` | Константа `GameMap.TrapTile = '^'` и метод `GameMap.IsTrap(int x, int y)`; символ `^` на клетке `(1, 5)` в `Levels.MapRows`; проверка `IsTrap` в `Actions.Move` (−3 HP и сообщение «Ловушка! -3 HP.») |
-| 2. Щит | | |
+| 2. Щит | `Item.cs`, `Catalog.cs`, `Levels.cs`, `Player.cs`, `Actions.cs`, `Renderer.cs` | Константа `Item.Armor = "броня"`; `Catalog.Shield()` (сила 2, цена 10); товар №3 `Catalog.Shield()` в `Levels.CreateGoods()`; `Player.Shield`, `Player.Armor`, `Player.EquipArmor`; ветка `Item.Armor` в `Actions.UseItem`; вывод брони (`player.Armor`) в `Renderer.Status` и `Renderer.BagText` |
 | 3. Броня защищает | | |
 
 ## Как выполнить

@@ -89,6 +89,16 @@ public static class Actions
             return "Вы взяли в руки: " + item.Name + ". Атака: " + player.Attack + ".";
         }
 
+        if (item.Kind == Item.Armor)
+        {
+            Item old = player.Shield;
+            player.Bag.RemoveAt(index);
+            player.EquipArmor(item);
+            if (old != null)
+                player.Bag.Add(old);
+            return "Вы надели: " + item.Name + ". Броня: " + player.Armor + ".";
+        }
+
         return item.Name + ": этот предмет нельзя использовать.";
     }
 

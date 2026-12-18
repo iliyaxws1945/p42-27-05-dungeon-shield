@@ -5,6 +5,7 @@ public class Item
     // Виды предметов
     public const string Potion = "зелье";
     public const string Weapon = "оружие";
+    public const string Armor = "броня";
     public const string Key = "ключ";
 
     public string Name { get; }
